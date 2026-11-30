@@ -88,9 +88,10 @@ for b in range(d,c+1):
 
 #sum of digits
 num=int(input("enter a num"))
-rem=0
+sum=0
 while num>0:
-    num=num%10
-    rem=rem+num
-    num=num/10
-print(int(rem))
+    re=num%10
+    sum=sum+re
+    num=num//10
+    
+print(int(sum))
